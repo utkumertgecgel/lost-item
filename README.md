@@ -1,4 +1,4 @@
-# 🔍 Kayıp Eşya Bildirim Sistemi(FRONTEND) 
+# 🔍 Kayıp Eşya Bildirim Sistemi 
 
 Kampüslerde, iş yerlerinde ve toplu yaşam alanlarında kayıp ve bulunan eşyaların bildirilmesi, takibi ve sahiplerine ulaştırılması için geliştirilmiş modern web uygulamasıdır.
 
