@@ -1,4 +1,4 @@
-# 🔍 Kayıp Eşya Bildirim Sistemi 
+#  Kayıp Eşya Bildirim Sistemi 
 
 Kampüslerde, iş yerlerinde ve toplu yaşam alanlarında kayıp ve bulunan eşyaların bildirilmesi, takibi ve sahiplerine ulaştırılması için geliştirilmiş modern web uygulamasıdır.
 
@@ -9,7 +9,7 @@ Kampüslerde, iş yerlerinde ve toplu yaşam alanlarında kayıp ve bulunan eşy
 
 ---
 
-## 📋 İçindekiler
+##  İçindekiler
 
 - [Özellikler](#-özellikler)
 - [Demo](#-demo)
@@ -22,7 +22,7 @@ Kampüslerde, iş yerlerinde ve toplu yaşam alanlarında kayıp ve bulunan eşy
 
 ---
 
-## 🚀 Özellikler
+##  Özellikler
 
 ### Ana Özellikler
 - ✅ **Kayıp Eşya Bildirimi** - Detaylı form ile kayıp eşya bildirme
@@ -33,16 +33,16 @@ Kampüslerde, iş yerlerinde ve toplu yaşam alanlarında kayıp ve bulunan eşy
 - ✅ **İstatistik Dashboard** - Anlık kayıp/bulunan eşya istatistikleri
 
 ### Teknik Özellikler
-- 🎨 **Modern UI/UX** - Material Design 3 ile profesyonel arayüz
-- 📱 **Responsive Tasarım** - Mobil ve masaüstü uyumlu
-- ⚡ **Hızlı Performans** - Angular 19 standalone components
-- 🔒 **Form Validasyonları** - Güçlü input doğrulama
-- 🎯 **SEO Dostu** - Meta tag optimizasyonu
-- 🌐 **Türkçe Arayüz** - Tam Türkçe dil desteği
+-  **Modern UI/UX** - Material Design 3 ile profesyonel arayüz
+-  **Responsive Tasarım** - Mobil ve masaüstü uyumlu
+-  **Hızlı Performans** - Angular 19 standalone components
+-  **Form Validasyonları** - Güçlü input doğrulama
+-  **SEO Dostu** - Meta tag optimizasyonu
+-  **Türkçe Arayüz** - Tam Türkçe dil desteği
 
 ---
 
-## 🖼️ Demo
+##  Demo
 
 ### Ana Sayfa
 - Hero section ve çağrı aksiyonu butonları
@@ -64,7 +64,7 @@ Kampüslerde, iş yerlerinde ve toplu yaşam alanlarında kayıp ve bulunan eşy
 
 ---
 
-## 🛠️ Teknolojiler
+##  Teknolojiler
 
 | Teknoloji | Versiyon | Açıklama |
 |-----------|----------|----------|
@@ -83,7 +83,7 @@ Kampüslerde, iş yerlerinde ve toplu yaşam alanlarında kayıp ve bulunan eşy
 
 ---
 
-## ⚡ Kurulum
+##  Kurulum
 
 ### Gereksinimler
 - Node.js 18+ 
@@ -124,7 +124,7 @@ npm run lint
 
 ---
 
-## 📁 Proje Yapısı
+##  Proje Yapısı
 
 ```
 src/
@@ -156,7 +156,7 @@ src/
 
 ---
 
-## 🔌 API Entegrasyonu
+##  API Entegrasyonu
 
 Bu proje **API-Ready** olarak tasarlanmıştır. Şu an mock data ile çalışmakta olup, backend entegrasyonu için hazırdır.
 
@@ -200,17 +200,15 @@ reportLostItem(item: Item): Observable<Item> {
 - **Firebase** - Serverless çözüm
 
 ### Gelecek Entegrasyonlar
-- 🔐 JWT Authentication
-- 📧 E-posta bildirim sistemi
-- 📸 Fotoğraf yükleme (Cloudinary/S3)
-- 🔔 Push notification desteği
-- 📊 Admin dashboard
+-  JWT Authentication
+-  E-posta bildirim sistemi
+-  Fotoğraf yükleme (Cloudinary/S3)
+-  Push notification desteği
+-  Admin dashboard
 
 ---
 
-## 🤝 Katkıda Bulunma
-
-Katkılarınızı bekliyoruz! 
+## Katkılarınızı bekliyoruz! 
 
 ### Nasıl Katkıda Bulunabilirsiniz?
 
@@ -230,7 +228,7 @@ Katkılarınızı bekliyoruz!
 
 ---
 
-## 📝 Kullanım Senaryoları
+##  Kullanım Senaryoları
 
 ### Senaryo 1: Kayıp Eşya Bildirimi
 1. Ana sayfadan "Kayıp Eşya Bildir" butonuna tıklayın
@@ -249,13 +247,13 @@ Katkılarınızı bekliyoruz!
 
 ---
 
-## 📄 Lisans
+##  Lisans
 
 Bu proje MIT Lisansı altında lisanslanmıştır. Detaylar için [LICENSE](LICENSE) dosyasına bakın.
 
 ---
 
-## 📞 İletişim
+##  İletişim
 
 - **GitHub:** [@utkumertgecgel](https://github.com/utkumertgecgel)
 ---
